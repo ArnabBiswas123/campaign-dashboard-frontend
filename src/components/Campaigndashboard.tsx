@@ -28,7 +28,7 @@ async function fetchCampaigns(params: {
   qs.set("page", String(params.page));
   qs.set("limit", String(PER_PAGE));
 
-  const res = await fetch(`${BASE_URL}api/v1/campaign/getcampaigns?${qs}`);
+  const res = await fetch(`${BASE_URL}api/v1/campaign/getcampaigns?${qs}`); 
   if (!res.ok) throw new Error(`Server error ${res.status}`);
 
   const json: ApiResponse = await res.json();
